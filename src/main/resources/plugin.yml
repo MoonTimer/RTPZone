@@ -1,0 +1,16 @@
+name: RTPZone
+version: '1.0-SNAPSHOT'
+main: me.moontimer.rTPZone.RTPZone
+api-version: '1.21'
+commands:
+  rtp:
+    description: Oeffnet das RTP-Zonen-GUI
+    usage: /rtp
+    permission: rtpzone.use
+permissions:
+  rtpzone.use:
+    description: Erlaubt /rtp
+    default: true
+  rtpzone.zone.*:
+    description: Erlaubt Zugriff auf alle RTP-Zonen
+    default: op

@@ -1,0 +1,24 @@
+gui:
+  title: "&8RTP Zonen"
+
+zones:
+  pvp:
+    name: "&cPVP-Zone"
+    world: "world"
+    enabled: true
+    permission: "rtpzone.zone.pvp"
+    minx: -200
+    maxx: 200
+    minz: -200
+    maxz: 200
+    icon: "IRON_SWORD"
+  farm:
+    name: "&aFarm-Zone"
+    world: "world"
+    enabled: true
+    permission: ""
+    minx: 300
+    maxx: 700
+    minz: 300
+    maxz: 700
+    icon: "WHEAT"
